@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nosotros — La Taza del buen gusto</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <h1>La Taza Del buen gusto</h1>
+      </a>
+      <nav class="main-nav" aria-label="Menú principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="about.html" aria-current="page">Nosotros</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="galeria.html">Galería</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="about-hero">
+      <h2>Nuestra historia</h2>
+      <p>Fundada en 2018 por amantes del café, La Taza Dorada nació con la misión de compartir cafés de origen y técnicas de preparación cuidadas.</p>
+    </section>
+
+    <section class="mission-vision">
+      <div class="mv-item">
+        <h3>Misión</h3>
+        <p>Promover la cultura del café de especialidad y el consumo responsable, apoyando a pequeños productores.</p>
+      </div>
+      <div class="mv-item">
+        <h3>Visión</h3>
+        <p>Ser un referente local en calidad y sostenibilidad para 2028.</p>
+      </div>
+    </section>
+
+    <section class="team">
+      <h3>Equipo</h3>
+      <div class="team-row">
+        <article class="team-member card">
+          <img src="https://th.bing.com/th/id/OIP.659KvEgM_NODH_pkj-BaaAHaHa?w=184&h=184&c=7&r=0&o=7&pid=1.7&rm=3" alt="Chef barista">
+          <h4>María López</h4>
+          <p>Head Barista</p>
+        </article>
+        <article class="team-member card">
+          <img src="https://th.bing.com/th/id/OIP.EGzhbdlR95h9eK3QQN-0EQHaE8?w=250&h=180&c=7&r=0&o=7&pid=1.7&rm=3" alt="Pastelero">
+          <h4>Carlos Peña</h4>
+          <p>Pastelero</p>
+        </article>
+        <article class="team-member card">
+          <img src="https://th.bing.com/th/id/OIP.kWgGd8dxILZLm9oy6iNRcQHaE8?w=265&h=180&c=7&r=0&o=7&pid=1.7&rm=3" alt="Gerente">
+          <h4>Ana Torres</h4>
+          <p>Gerente</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <h4>La Taza Dorada</h4>
+        <p>Av. Ejemplo 123 • Miraflores, Lima</p>
+      </div>
+      <div class="footer-right">
+        <nav>
+          <ul>
+            <li><a href="contact.html">Contacto</a></li>
+          </ul>
+        </nav>
+        <p class="copyright">© <span id="year2"></span> La Taza Dorada</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year2').textContent = new Date().getFullYear();</script>
+</body>
+</html>

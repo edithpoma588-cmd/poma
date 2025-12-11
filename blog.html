@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Blog & Testimonios — La Taza Del buen gusto</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><h1>La Taza Del buen gusto</h1></a>
+      <nav class="main-nav" aria-label="Menú principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="about.html">Nosotros</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="galeria.html">Galería</a></li>
+          <li><a href="blog.html" aria-current="page">Blog</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2>Novedades & Testimonios</h2>
+
+    <!-- Estructura de lista de artículos: imagen a un lado, texto al otro -->
+    <section class="article-list">
+      <article class="article card">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.CPyHIqeOqlTS3kUosqhgLgHaE8?cb=ucfimg2&ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Origen">
+        <div class="article-body">
+          <h3>Nuevo origen: cafés del Valle de Cajamarca</h3>
+          <p>Hemos incorporado productores locales del valle — notas florales y chocolate.</p>
+        </div>
+      </article>
+
+      <article class="article card">
+        <img src="https://img.freepik.com/foto-gratis/camarera-feliz-dando-cafe-clientes-mientras-sirve-cafeteria_637285-2335.jpg?t=st=1705179647~exp=1705180247~hmac=11d6a98e38336dd9aae48a6f253381cf76cc83176849cdeabc4dc5880bd91418" alt="Clientes">
+        <div class="article-body">
+          <h3>Gracias por sus comentarios</h3>
+          <p>"Excelente servicio y cafés con personalidad" — Juliana R.</p>
+        </div>
+      </article>
+
+      <article class="article card">
+        <img src="https://www.comsa.hn/wp-content/uploads/2023/07/WhatsApp-Image-2023-07-03-at-08.05.54.jpeg" alt="Taller">
+        <div class="article-body">
+          <h3>Taller de latte art</h3>
+          <p>Inscripciones abiertas para nuestro taller del próximo mes. Cupos limitados.</p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner"><div><h4>La Taza Dorada</h4></div><div><p>© <span id="year5"></span></p></div></div>
+  </footer>
+
+  <script>document.getElementById('year5').textContent = new Date().getFullYear();</script>
+</body>
+</html>

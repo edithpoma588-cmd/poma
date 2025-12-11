@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>La Taza Dorada — Cafetería de Especialidad</title>
+  <link rel="stylesheet" href="estilo.css" />
+  <link href="https://th.bing.com/th/id/OIP.eBhykymtwQ3hcuzmd5s0qQHaHP?w=207&h=203&c=7&r=0&o=7&pid=1.7&rm=3" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <h1>La Taza del buen gusto</h1>
+        <p class="tag">Café de especialidad & repostería artesanal</p>
+      </a>
+
+      <nav class="main-nav" aria-label="Menú principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="about.html">Nosotros</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="galeria.html">Galería</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" aria-label="Hero">
+      <div class="hero-overlay container">
+        <h2>Especialidad en cada taza</h2>
+        <p>Seleccionamos granos de origen único y los preparamos con amor.</p>
+        <a class="btn" href="services.html">Conoce nuestros cafés</a>
+      </div>
+    </section>
+
+    <!-- Introducción -->
+    <section class="intro container">
+      <article>
+        <h3>Bienvenido a La Taza del buen gusto</h3>
+        <p>Somos una cafetería local dedicada a ofrecer cafés de origen y repostería artesanal. Nuestro objetivo es crear experiencias memorables alrededor del café, la comunidad y la sostenibilidad.</p>
+      </article>
+    </section>
+
+    <!-- Destacados (3 elementos alineados con Flexbox) -->
+    <section class="highlights container" aria-label="Destacados">
+      <h3>Destacados</h3>
+      <div class="highlights-row">
+        <div class="card highlight">
+          <img src="https://img.freepik.com/foto-gratis/hombre-preparando-cafe-maquina-cafe_107420-84959.jpg?size=626&ext=jpg" alt="Latte art">
+          <h4>Baristas expertos</h4>
+          <p>Preparaciones con técnica y pasión.</p>
+        </div>
+        <div class="card highlight">
+          <img src="https://th.bing.com/th/id/OIP.nu2MbMv_R-2xTms1r7cK0QHaEK?w=313&h=180&c=7&r=0&o=7&pid=1.7&rm=3" alt="Pastelería">
+          <h4>Repostería artesanal</h4>
+          <p>Recetas caseras, ingredientes locales.</p>
+        </div>
+        <div class="card highlight">
+          <img src="https://fnb.coffee/wp-content/uploads/2025/03/Coffee-Roastery.jpeg" alt="Tostadora">
+          <h4>Tostado propio</h4>
+          <p>Control de perfil para sabores únicos.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <h4>La Taza del buen gusto</h4>
+        <p>Av. la mar 123 • Miraflores, Lima</p>
+      </div>
+      <div class="footer-right">
+        <nav>
+          <ul>
+            <li><a href="contact.html">Contacto</a></li>
+            <li><a href="privacy.html">Política</a></li>
+          </ul>
+        </nav>
+        <p class="copyright">© <span id="year"></span> La Taza del buen gusto</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // small script to set current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

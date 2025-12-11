@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contacto — La Taza Del buen gusto</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><h1>La Taza Del buen gusto</h1></a>
+      <nav class="main-nav" aria-label="Menú principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="about.html">Nosotros</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="galeria.html">Galería</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container contact-page">
+    <h2>Contacto</h2>
+
+    <section class="contact-columns">
+      <div class="contact-form card">
+        <h3>Envíanos un mensaje</h3>
+        <!-- Formulario con validaciones HTML -->
+        <form action="#" method="post" novalidate>
+          <label for="name">Nombre *</label>
+          <input id="name" name="name" type="text" required minlength="2" placeholder="Tu nombre">
+
+          <label for="email">Correo electrónico *</label>
+          <input id="email" name="email" type="email" required placeholder="tu@ejemplo.com">
+
+          <label for="subject">Asunto</label>
+          <input id="subject" name="subject" type="text" placeholder="Asunto del mensaje">
+
+          <label for="message">Mensaje *</label>
+          <textarea id="message" name="message" rows="6" required minlength="10" placeholder="Escribe tu mensaje..."></textarea>
+
+          <button class="btn" type="submit">Enviar</button>
+        </form>
+      </div>
+
+      <aside class="contact-info card">
+        <h3>Visítanos / Datos</h3>
+        <p><strong>Dirección:</strong> Av. Ejemplo 123, Miraflores, Lima</p>
+        <p><strong>Teléfono:</strong> +51 9XX XXX XXX</p>
+        <p><strong>Redes:</strong> @LaTazaDelbuen sabor</p>
+
+        <h4>Mapa</h4>
+        <!-- Google Maps embed (la mar: Miraflores, Lima) -->
+        <div class="map-wrapper">
+          <iframe
+            src="https://www.google.com/maps?q=Miraflores%2C%20Lima%2C%20Peru&output=embed"
+            width="100%" height="220" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner"><div><h4>La Taza Dorada</h4></div><div><p>© <span id="year6"></span></p></div></div>
+  </footer>
+
+  <script>document.getElementById('year6').textContent = new Date().getFullYear();</script>
+</body>
+</html>

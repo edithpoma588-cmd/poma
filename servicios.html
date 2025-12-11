@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Servicios & Productos — La Taza Del buen gusto</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><h1>La Taza del buen gusto</h1></a>
+      <nav class="main-nav" aria-label="Menú principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="about.html">Nosotros</a></li>
+          <li><a href="servicios.html" aria-current="page">Servicios</a></li>
+          <li><a href="galeria.html">Galería</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <h2>Nuestros Servicios y Productos</h2>
+      <p>Ofrecemos una selección cuidada de cafés, bebidas especiales, repostería y servicios para eventos.</p>
+    </section>
+
+    <!-- Cards (al menos 8) alineadas con flex y flex-wrap -->
+    <section class="cards-row">
+      <!-- Cada .card representa un producto / servicio -->
+      <article class="card service">
+        <img src="https://th.bing.com/th/id/OIP.F_TX-GZDekd7abw2KV3WygHaE8?w=294&h=196&c=7&r=0&o=7&pid=1.7&rm=3" alt="Espresso">
+        <h4>Espresso single-origin</h4>
+        <p>49 g de intensidad, nota cítrica y dulce.</p>
+      </article>
+
+      <article class="card service">
+        <img src="https://th.bing.com/th/id/OIP.gLfpq8tIDAy47DA1jAL1agHaE8?w=248&h=180&c=7&r=0&o=7&pid=1.7&rm=3" alt="Latte">
+        <h4>Latte Art</h4>
+        <p>Preparación cremosa con arte en superficie.</p>
+      </article>
+
+      <article class="card service">
+        <img src="https://th.bing.com/th/id/OIP.1sy9RBdmncUsAlKVAfE9gAHaJQ?w=141&h=180&c=7&r=0&o=7&pid=1.7&rm=3" alt="Pour over">
+        <h4>Pour-over</h4>
+        <p>Filtro manual para extracción controlada.</p>
+      </article>
+
+      <article class="card service">
+        <img src="https://th.bing.com/th/id/OIP.c_5iu9b-jOsF_XgabKGrjQHaE8?w=262&h=180&c=7&r=0&o=7&pid=1.7&rm=3" alt="Cold brew">
+        <h4>Cold Brew</h4>
+        <p>Infusión fría de larga duración y baja acidez.</p>
+      </article>
+
+      <article class="card service">
+        <img src="https://th.bing.com/th/id/OIP.UnPvqh1h9oKR9ie-hQ_7xQHaE7?w=271&h=180&c=7&r=0&o=7&pid=1.7&rm=3" alt="Croissant">
+        <h4>Croissants artesanales</h4>
+        <p>Masa hojaldrada, con mantequilla local.</p>
+      </article>
+
+      <article class="card service">
+        <img src="https://th.bing.com/th/id/OIP.itAfFIYBDkmLQShCLnnS6QHaFj?w=228&h=180&c=7&r=0&o=7&pid=1.7&rm=3" alt="Pastel">
+        <h4>Tartas por porción</h4>
+        <p>Sabores de temporada, ideales para compartir.</p>
+      </article>
+
+      <article class="card service">
+        <img src="https://th.bing.com/th/id/OIP.jfinuZgTtbFuTY434hE5VwHaEK?w=275&h=180&c=7&r=0&o=7&pid=1.7&rm=3" alt="Galletas">
+        <h4>Galletas & snacks</h4>
+        <p>Opciones veganas y sin gluten disponibles.</p>
+      </article>
+
+      <article class="card service">
+        <img src="https://th.bing.com/th/id/OIP.YPRCsU10-SGu4c5MWyTJdAHaFU?w=243&h=180&c=7&r=0&o=7&pid=1.7&rm=3" alt="Catering">
+        <h4>Servicio para eventos</h4>
+        <p>Catering de café y repostería para reuniones y eventos.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left"><h4>La Taza Dorada</h4><p>Av. Ejemplo 123 • Miraflores</p></div>
+      <div class="footer-right">
+        <nav><ul><li><a href="contact.html">Contacto</a></li></ul></nav>
+        <p class="copyright">© <span id="year3"></span></p>
+      </div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year3').textContent = new Date().getFullYear();</script>
+</body>
+</html>
